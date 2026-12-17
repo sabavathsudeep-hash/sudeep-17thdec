@@ -6,10 +6,9 @@ This repository contains the code for the 7PAM2002 Machine Learning and Neural N
 
 | File | Description |
 |------|-------------|
-| `25033981_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
-| `25033981_claude.ipynb` | Claude-built classifier pipeline |
-| `MLNN_assignment_data_2026A.xlsx` | The dataset |
-| `requirements.txt` | Python dependencies |
+| `Sudeep_chatgpt_code.ipynb` | ChatGPT-built classifier pipeline |
+| `Sudeep_claude_code.ipynb` | Claude-built classifier pipeline |
+
 
 ## What the code does
 
